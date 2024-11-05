@@ -4,7 +4,7 @@ This game is **very** simple, that even a disabled, retarded toddler can grind i
 
 
 ## Notable pages:
-* placeholder
+* [Characters](https://github.com/CornSeller69/Axel-in-Harlem-Clicker/wiki/Characters)
 * placeholder
 * placeholder
 * placeholder
