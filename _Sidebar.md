@@ -1,0 +1,1 @@
+![AiH:C - Wiki.](https://raw.githubusercontent.com/CornSeller69/Axel-in-Harlem-Clicker/refs/heads/main/Materials/menu.jpg)
