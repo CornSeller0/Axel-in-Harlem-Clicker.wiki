@@ -10,4 +10,6 @@ Cowboy on a horse. Secret double agent for ATF that blends himself into cartels 
 
 ![cawboy](https://github.com/CornSeller69/Axel-in-Harlem-Clicker/blob/main/Materials/cowboy.png?raw=true)
 
-#** WORK IN PROGRESS**
+
+
+**WORK IN PROGRESS**
