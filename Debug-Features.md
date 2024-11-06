@@ -5,5 +5,5 @@ With each new addition worth adding into this Debug Menu it will be updated.
 _They are a collection of somewhat "cheats" for quicker access to some things, this can include free upgrades, free money, resets of values, placeholders, tests, incoming features & etc._
 
 
-[Debug Features for Version 0.9 (beta)](https://github.com/user-attachments/files/17527609/debug.zip)
+[Debug Features for Version 0.9 (beta)](https://github.com/user-attachments/files/17527609/debug.zip)<br>
 [Debug Features for Version 1.1 (beta) and higher](https://github.com/user-attachments/files/17637292/debug.zip)
