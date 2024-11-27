@@ -1,5 +1,5 @@
 >[!CAUTION]
->Will only work in v1.4 (beta) and newer, since that's when this was added.
+>Will only work in v1.5 (beta) and newer, since that's when this was added.
 
 _You can now insert your own translations into the game!_
 
